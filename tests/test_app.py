@@ -12,5 +12,5 @@ def test_home_route(monkeypatch):
     response = client.get("/")
 
     assert response.status_code == 200
-    assert b"Incorrect message" in response.data
+    assert b"Hello Unknown Student!" in response.data
     assert b"visited 1 times" in response.data
